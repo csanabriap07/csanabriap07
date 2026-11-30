@@ -7,7 +7,7 @@
 
 ## 🚀 Proyectos Destacados  
 
-### [GYMFLOW](https://github.com/csanabriap07/GYMFLOW)
+### 🏋️‍♂️[GYMFLOW](https://github.com/csanabriap07/GYMFLOW)
 Aplicación del modelo de negocios de un gimnasio con prospecto a venta para pyme dedicadas al ambito
 **Tecnologías:** Python • Docker •Typescript • Monolito modular
 
@@ -19,7 +19,7 @@ Calculadora termodinámica inteligente para estimar propiedades del agua y R134a
 
 ---
 
-### 💼 [Challup - App de Retos y Hábitos]
+### 💼 [Challup - App de Retos y Hábitos](https://github.com/shofi1003/BugBusters_grupo11_ingesoft1)
 Red social gamificada que promueve el crecimiento personal mediante retos y hábitos diarios, con un enfoque colaborativo.  
 **Tecnologías:** Flutter • SQLite • Firebase • Arquitectura MVC  
 
